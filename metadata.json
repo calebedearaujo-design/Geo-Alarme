@@ -1,0 +1,6 @@
+{
+  "name": "Alarme Geográfico",
+  "description": "Alarme automático por proximidade utilizando GPS e funcionamento em background.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
